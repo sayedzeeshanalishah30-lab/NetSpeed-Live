@@ -1,0 +1,46 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">NetSpeed Live</string>
+    <string name="app_subtitle">Real-time status bar monitor</string>
+
+    <string name="status_running">Running</string>
+    <string name="status_stopped">Stopped</string>
+    <string name="network_idle">Waiting to start</string>
+
+    <string name="status_bar_preview_label">Status bar preview</string>
+    <string name="preview_time">9:41</string>
+
+    <string name="label_download">Download</string>
+    <string name="label_upload">Upload</string>
+    <string name="label_total_speed">Live Speed</string>
+    <string name="default_speed_zero">0 B/s</string>
+    <string name="default_speed_value">0.0</string>
+    <string name="default_speed_unit">KB/s</string>
+    <string name="default_usage_zero">0 B</string>
+
+    <string name="section_controls">Controls</string>
+    <string name="control_service_title">Status Bar Speed Monitor</string>
+    <string name="control_service_subtitle">Updates every second next to the Wi-Fi icon</string>
+    <string name="control_boot_title">Auto-Start on Boot</string>
+    <string name="control_boot_subtitle">Resume speed monitoring after restarting your phone</string>
+
+    <string name="section_today_usage">Today\'s Data Usage</string>
+    <string name="label_wifi">Wi-Fi</string>
+    <string name="label_mobile">Mobile</string>
+    <string name="action_reset_usage">Reset Today</string>
+    <string name="usage_reset_toast">Today\'s usage counters reset</string>
+
+    <string name="tip_title">Keep running smoothly</string>
+    <string name="tip_body">On Xiaomi / MIUI / HyperOS and similar devices, set Battery Saver to \"No restrictions\" so the status bar icon stays live.</string>
+    <string name="action_battery_settings">App Battery Settings</string>
+    <string name="battery_settings_unavailable">Unable to open app settings</string>
+
+    <string name="notif_channel_name">Live Internet Speed</string>
+    <string name="notif_channel_desc">Shows real-time internet speed in the status bar and daily data usage in the expanded notification.</string>
+    <string name="notif_title_format">Speed: %1$s</string>
+    <string name="notif_compact_format">↓ %1$s  •  ↑ %2$s</string>
+    <string name="notif_today_label">Today:</string>
+    <string name="action_stop">Stop</string>
+
+    <string name="permission_notifications_required">Notification permission is required to show the speed icon in the status bar.</string>
+</resources>

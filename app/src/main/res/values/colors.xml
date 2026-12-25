@@ -1,0 +1,29 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="bg_screen">#F4F7FA</color>
+    <color name="bg_card">#FFFFFF</color>
+    <color name="bg_card_subtle">#EDF2F7</color>
+    <color name="stroke_card">#E2E8F0</color>
+    <color name="divider">#E8EEF4</color>
+
+    <color name="text_primary">#0F172A</color>
+    <color name="text_secondary">#64748B</color>
+    <color name="text_on_accent">#FFFFFF</color>
+
+    <color name="accent_primary">#0EA5E9</color>
+    <color name="accent_primary_soft">#E0F2FE</color>
+    <color name="accent_green">#059669</color>
+    <color name="accent_green_soft">#DCFCE7</color>
+    <color name="accent_download">#0284C7</color>
+    <color name="accent_upload">#D97706</color>
+    <color name="accent_wifi">#0284C7</color>
+    <color name="accent_mobile">#7C3AED</color>
+
+    <color name="preview_bar_bg">#111827</color>
+    <color name="preview_bar_fg">#F8FAFC</color>
+    <color name="chip_stopped_bg">#E2E8F0</color>
+
+    <color name="notif_text_primary">#0F172A</color>
+    <color name="notif_text_secondary">#64748B</color>
+    <color name="notif_divider">#E2E8F0</color>
+</resources>
